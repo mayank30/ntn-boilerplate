@@ -4,9 +4,9 @@
   "description": "Nuxt-Tailwind-NetlifyCMS boilerplate",
   "author": "Sven Parker <hello+dev@svenparker.com> (https://svenparker.com)",
   "scripts": {
-    "dev": "nuxt",
-    "build": "nuxt build",
-    "start": "nuxt start",
+    "dev": "node init && nuxt",
+    "build": "node init && nuxt build",
+    "start": "node init && nuxt start",
     "generate": "nuxt generate"
   },
   "repository": {
@@ -24,7 +24,7 @@
     "@nuxtjs/svg": "^0.4.0",
     "@nuxtjs/tailwindcss": "^4.2.1",
     "eslint": "^8.22.0",
-    "eslint-config-prettier": "^8.5.0",
+    "eslint-config-prettier": "^8.8.0",
     "eslint-plugin-prettier": "^4.0.0",
     "netlify-cli": "^11.1.0",
     "nuxt-purgecss": "^1.0.0",
